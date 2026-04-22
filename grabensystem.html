@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aufbau des Grabensystems – Der Grabenkrieg 1914–1918</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <span class="nav-brand">Der Grabenkrieg</span>
+      <ul class="nav-links">
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="grabensystem.html" class="active">Grabensystem</a></li>
+        <li><a href="taktik.html">Taktik &amp; Verdun</a></li>
+        <li><a href="alltag.html">Alltag</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <p class="breadcrumb"><a href="index.html">Startseite</a> › Grabensystem</p>
+      <h1>Aufbau des Grabensystems</h1>
+      <p style="color:#CBD5E0; font-family:'Source Sans 3',sans-serif; margin-bottom:0;">
+        Technik, Struktur und Funktion der Schützengräben an der Westfront
+      </p>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <p>
+      Das Grabensystem des Ersten Weltkriegs war weit mehr als ein einfacher Erdgraben. Es handelte
+      sich um eine hochkomplexe, mehrere Kilometer tiefe Verteidigungsanlage — systematisch geplant,
+      technisch ausgereift und für das Überleben von tausenden Soldaten konzipiert. Zu verstehen, wie
+      diese Systeme aufgebaut waren, ist der Schlüssel zur Frage, warum der Krieg so lange dauerte und
+      warum so viele Offensiven scheiterten.<sup><a href="#quelle-1">[1]</a></sup>
+    </p>
+
+    <h2>Die drei Linien</h2>
+    <p>
+      Das britische und französische Grabensystem bestand aus drei parallel verlaufenden Linien, die
+      durch ein Netz von Verbindungsgräben miteinander verbunden waren:
+    </p>
+
+    <div class="two-col">
+      <div>
+        <h3>1. Vordere Linie (Frontgraben)</h3>
+        <p>
+          Der Frontgraben, auch <em>fire trench</em> genannt, war der am nächsten am Feind gelegene Graben.
+          Hier postierte sich die Wache — besonders beim sogenannten <em>Stand-to</em> in der Dämmerung,
+          dem gefährlichsten Moment des Tages. Der Frontgraben war schmal, tief (mindestens 180 cm) und
+          mit einer <strong>Brustwehr</strong> (Parapet) aus aufgestapelten Sandsäcken gesichert, die Deckung
+          gegen direktes Feuer bot.<sup><a href="#quelle-2">[2]</a></sup>
+        </p>
+
+        <h3>2. Unterstützungslinie</h3>
+        <p>
+          Rund 50–100 Meter hinter dem Frontgraben lag die Unterstützungslinie. Ihre Aufgabe war es,
+          Truppen bereitzuhalten, die bei einem feindlichen Durchbruch sofort eingesetzt werden konnten.
+          Ausserdem befanden sich hier häufig Maschinengewehrnester und Mörserstellungen.
+        </p>
+      </div>
+      <div>
+        <h3>3. Reservelinie</h3>
+        <p>
+          Die dritte Linie lag weitere 100–300 Meter hinter der Unterstützungslinie. Hier ruhten
+          Soldaten, die von der Frontlinie abgelöst worden waren (→ <a href="alltag.html">Etappensystem</a>).
+          In dieser Zone befanden sich auch Unterkünfte (Bunker, Erdlöcher), Sanitätsstationen und
+          Befehlsstände.
+        </p>
+
+        <h3>Verbindungsgräben</h3>
+        <p>
+          Die drei Linien wurden durch senkrecht verlaufende Verbindungsgräben (<em>communication trenches</em>)
+          verbunden. Über sie wurden Verstärkungen, Munition und Verpflegung an die Front geliefert —
+          ohne im offenen Gelände dem Feindfeuer ausgesetzt zu sein. Das gesamte Netz konnte auf
+          <strong>mehrere Kilometer Tiefe</strong> anwachsen.<sup><a href="#quelle-3">[3]</a></sup>
+        </p>
+      </div>
+    </div>
+
+    <hr>
+
+    <h2>Interaktives Grabenschnitt-Diagramm</h2>
+    <p>
+      Das folgende Diagramm zeigt den typischen Querschnitt eines Frontgrabens.
+      <strong>Klicken Sie auf die roten Markierungspunkte</strong>, um Details zu den einzelnen
+      Bestandteilen zu erfahren.
+    </p>
+
+    <div class="trench-diagram-wrap" id="trench-wrap">
+      <!-- Tooltip -->
+      <div id="trench-tooltip">
+        <span class="close-tip" onclick="document.getElementById('trench-tooltip').style.display='none'">✕</span>
+        <strong id="tip-title"></strong>
+        <span id="tip-body"></span>
+      </div>
+
+      <!-- SVG Diagram -->
+      <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Querschnitt eines Schützengrabens">
+
+        <!-- Sky / background -->
+        <rect x="0" y="0" width="800" height="160" fill="#B0C4D8" opacity="0.4"/>
+
+        <!-- Ground level fill -->
+        <rect x="0" y="160" width="800" height="160" fill="#8B7355" opacity="0.7"/>
+
+        <!-- No man's land (left side) -->
+        <rect x="0" y="155" width="120" height="10" fill="#6B5A3E"/>
+        <text x="60" y="145" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="11" fill="#4A5568">Niemandsland</text>
+
+        <!-- Barbed wire (left) -->
+        <line x1="110" y1="155" x2="135" y2="155" stroke="#444" stroke-width="2"/>
+        <text x="122" y="148" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="9" fill="#444">✕✕✕</text>
+
+        <!-- Parapet (front wall, raised above ground) -->
+        <rect x="135" y="130" width="30" height="30" fill="#7A6455" rx="1"/>
+        <!-- Sandbags visual -->
+        <rect x="137" y="133" width="12" height="8" fill="#9C8060" rx="2" opacity="0.9"/>
+        <rect x="151" y="133" width="12" height="8" fill="#9C8060" rx="2" opacity="0.9"/>
+        <rect x="137" y="143" width="12" height="8" fill="#9C8060" rx="2" opacity="0.9"/>
+        <rect x="151" y="143" width="12" height="8" fill="#9C8060" rx="2" opacity="0.9"/>
+        <text x="150" y="123" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="10" fill="#4A5568">Parapet</text>
+
+        <!-- Trench cut -->
+        <rect x="165" y="160" width="80" height="130" fill="#5C4A30"/>
+        <!-- Trench walls -->
+        <rect x="163" y="155" width="6" height="135" fill="#7A6250"/>
+        <rect x="241" y="155" width="6" height="135" fill="#7A6250"/>
+
+        <!-- Fire step -->
+        <rect x="165" y="215" width="30" height="15" fill="#6B5540" rx="1"/>
+        <text x="180" y="244" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="10" fill="#F5F0E8">Schiessstufe</text>
+
+        <!-- Duckboards (floor) -->
+        <rect x="167" y="280" width="74" height="8" fill="#8B6914" rx="1"/>
+        <line x1="175" y1="280" x2="175" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+        <line x1="185" y1="280" x2="185" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+        <line x1="195" y1="280" x2="195" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+        <line x1="205" y1="280" x2="205" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+        <line x1="215" y1="280" x2="215" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+        <line x1="225" y1="280" x2="225" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+        <line x1="235" y1="280" x2="235" y2="288" stroke="#6B5510" stroke-width="1.5"/>
+
+        <!-- Parados (back wall) -->
+        <rect x="247" y="138" width="25" height="22" fill="#7A6455" rx="1"/>
+        <rect x="249" y="140" width="10" height="7" fill="#9C8060" rx="2" opacity="0.9"/>
+        <rect x="260" y="140" width="10" height="7" fill="#9C8060" rx="2" opacity="0.9"/>
+        <rect x="249" y="149" width="10" height="7" fill="#9C8060" rx="2" opacity="0.9"/>
+        <rect x="260" y="149" width="10" height="7" fill="#9C8060" rx="2" opacity="0.9"/>
+        <text x="259" y="130" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="10" fill="#4A5568">Parados</text>
+
+        <!-- Dugout entrance -->
+        <rect x="215" y="230" width="32" height="20" fill="#3A2A15" rx="2"/>
+        <text x="231" y="264" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="10" fill="#F5F0E8">Bunker</text>
+
+        <!-- Communication trench (right) -->
+        <rect x="272" y="160" width="40" height="130" fill="#5C4A30" opacity="0.7"/>
+        <rect x="270" y="155" width="6" height="135" fill="#7A6250"/>
+        <rect x="308" y="155" width="6" height="135" fill="#7A6250"/>
+        <text x="292" y="145" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="10" fill="#4A5568">Verbindungsgraben</text>
+
+        <!-- Support trench (simplified) -->
+        <rect x="350" y="160" width="80" height="100" fill="#5C4A30" opacity="0.6"/>
+        <rect x="348" y="155" width="5" height="105" fill="#7A6250"/>
+        <rect x="430" y="155" width="5" height="105" fill="#7A6250"/>
+        <text x="390" y="145" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="11" fill="#4A5568">Unterstützungslinie</text>
+
+        <!-- Reserve area -->
+        <rect x="490" y="160" width="80" height="80" fill="#5C4A30" opacity="0.5"/>
+        <rect x="488" y="155" width="5" height="85" fill="#7A6250"/>
+        <rect x="570" y="155" width="5" height="85" fill="#7A6250"/>
+        <text x="530" y="145" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="11" fill="#4A5568">Reservelinie</text>
+
+        <!-- Depth arrows / labels -->
+        <line x1="165" y1="310" x2="245" y2="310" stroke="#8B2E2E" stroke-width="1" marker-end="url(#arrow)"/>
+        <line x1="245" y1="310" x2="165" y2="310" stroke="#8B2E2E" stroke-width="1"/>
+        <text x="205" y="322" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="9" fill="#8B2E2E">~2,5 m breit</text>
+
+        <!-- Sky label -->
+        <text x="60" y="80" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-size="11" fill="#4A5568" font-style="italic">Niemandsland</text>
+        <line x1="0" y1="157" x2="800" y2="157" stroke="#6B5A3E" stroke-width="2" stroke-dasharray="4,4" opacity="0.5"/>
+
+        <!-- HOTSPOTS -->
+        <g class="hotspot" data-key="parapet">
+          <circle class="hotspot-circle" cx="150" cy="138" r="10"/>
+          <text class="hotspot-label" x="150" y="138">1</text>
+        </g>
+        <g class="hotspot" data-key="firestep">
+          <circle class="hotspot-circle" cx="185" cy="220" r="10"/>
+          <text class="hotspot-label" x="185" y="220">2</text>
+        </g>
+        <g class="hotspot" data-key="duckboard">
+          <circle class="hotspot-circle" cx="205" cy="296" r="10"/>
+          <text class="hotspot-label" x="205" y="296">3</text>
+        </g>
+        <g class="hotspot" data-key="dugout">
+          <circle class="hotspot-circle" cx="231" cy="240" r="10"/>
+          <text class="hotspot-label" x="231" y="240">4</text>
+        </g>
+        <g class="hotspot" data-key="parados">
+          <circle class="hotspot-circle" cx="260" cy="148" r="10"/>
+          <text class="hotspot-label" x="260" y="148">5</text>
+        </g>
+        <g class="hotspot" data-key="communication">
+          <circle class="hotspot-circle" cx="292" cy="200" r="10"/>
+          <text class="hotspot-label" x="292" y="200">6</text>
+        </g>
+        <g class="hotspot" data-key="wire">
+          <circle class="hotspot-circle" cx="122" cy="162" r="10"/>
+          <text class="hotspot-label" x="122" y="162">7</text>
+        </g>
+
+      </svg>
+    </div><!-- /trench-diagram-wrap -->
+
+    <hr>
+
+    <h2>Bauweise und Materialien</h2>
+    <div class="two-col">
+      <div>
+        <h3>Konstruktion</h3>
+        <p>
+          Ein Graben wurde in der Regel nicht als gerade Linie gebaut, sondern in einem <strong>Zickzack-Muster</strong>
+          (sogenannte <em>traverses</em>). Diese Bauweise diente dazu, die Wirkung von Granateneinschlägen und
+          feindlichen Durchbrüchen zu begrenzen: Ein Infanterist, der in den Graben einbrach, konnte so nicht
+          einfach die gesamte Linie entlangfeuern.<sup><a href="#quelle-2">[2]</a></sup>
+        </p>
+        <p>
+          Die Grabenböden wurden mit hölzernen Rosten (<em>duckboards</em>) ausgelegt, um den allgegenwärtigen
+          Schlamm zu bekämpfen. Die Wände wurden mit Holzbalken, Faschinen (gebündeltem Reisig) oder
+          gewellten Eisenblechen (<em>corrugated iron</em>) gestützt.
+        </p>
+      </div>
+      <div>
+        <h3>Das Niemandsland</h3>
+        <p>
+          Zwischen den feindlichen Frontgräben lag das Niemandsland (<em>No Man's Land</em>) — ein Streifen von
+          oft nur 50 bis 200 Metern Breite, der zu einem der tödlichsten Orte des Krieges wurde.
+          Bedeckt mit Stacheldrahtverhauen, übersat mit Granattrichtern und durchsetzt mit unbestatteten
+          Toten, war das Niemandsland bei Tageslicht praktisch unüberquerbar.<sup><a href="#quelle-4">[4]</a></sup>
+        </p>
+        <p>
+          Nur in der Nacht wagten sich Patrouillen ins Niemandsland — um feindliche Stellungen
+          auszukundschaften, Gefangene zu machen oder die eigenen Stacheldrahthindernisse zu reparieren.
+          Das Niemandsland symbolisiert wie kein anderer Ort die Stagnation des Krieges: Für einen Gewinn
+          von wenigen hundert Metern starben bisweilen zehntausende Soldaten.
+        </p>
+      </div>
+    </div>
+
+    <hr>
+
+    <h2>Warum das System so effektiv war</h2>
+    <p>
+      Die Tiefe des Grabensystems machte es nahezu unmöglich, es durch eine einzelne Offensive zu
+      durchbrechen. Selbst wenn Angreifer die vorderste Linie überrannten, stiessen sie sofort auf
+      die zweite und dritte Linie — frische Truppen, gut verschanzt, in bekanntem Gelände. Gleichzeitig
+      verloren die Angreifer bei jedem Meter Vordringen ihre eigene Deckung und gerieten unter das
+      Kreuzfeuer der Reserven.<sup><a href="#quelle-1">[1]</a></sup>
+    </p>
+    <p>
+      Das Grabensystem war also nicht nur eine passive Verteidigung, sondern eine aktive
+      <strong>taktische Struktur</strong>: Es erlaubte es, mit verhältnismässig wenigen Soldaten eine
+      lange Front zu halten, während die Mehrheit der Truppen in Reserve blieb.
+      Diese Logik des Stellungskriegs wird auf der nächsten Seite vertieft.
+      → <a href="taktik.html">Taktik und Stellungskrieg</a>
+    </p>
+
+  </div><!-- /container -->
+
+  <section class="quellen" id="quellen">
+    <div class="quellen-inner">
+      <h2>Quellenangaben</h2>
+      <ol>
+        <li id="quelle-1">Keegan, John: <em>Der Erste Weltkrieg. Eine europäische Tragödie.</em> Rowohlt, Hamburg 2000, S. 180–200.</li>
+        <li id="quelle-2">Griffith, Paddy: <em>Battle Tactics of the Western Front. The British Army's Art of Attack, 1916–18.</em> Yale University Press, New Haven 1994, S. 12–35.</li>
+        <li id="quelle-3">Macdonald, Lyn: <em>Somme.</em> Michael Joseph, London 1983, S. 28–45.</li>
+        <li id="quelle-4">Brown, Malcolm: <em>Tommy Goes to War.</em> Tempus, Stroud 1999, S. 66–88.</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>Schulprojekt Geschichte &mdash; Der Grabenkrieg 1914–1918 &mdash; Alle verwendeten Quellen sind auf den jeweiligen Seiten angegeben.</p>
+  </footer>
+
+  <script src="js/trench-map.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz – Der Grabenkrieg 1914–1918</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <span class="nav-brand">Der Grabenkrieg</span>
+      <ul class="nav-links">
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="grabensystem.html">Grabensystem</a></li>
+        <li><a href="taktik.html">Taktik &amp; Verdun</a></li>
+        <li><a href="alltag.html">Alltag</a></li>
+        <li><a href="quiz.html" class="active">Quiz</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <p class="breadcrumb"><a href="index.html">Startseite</a> › Quiz</p>
+      <h1>Wissensquiz: Grabenkrieg</h1>
+      <p style="color:#CBD5E0; font-family:'Source Sans 3',sans-serif; margin-bottom:0;">
+        10 Fragen zu Aufbau, Taktik und Alltag im Ersten Weltkrieg
+      </p>
+    </div>
+  </div>
+
+  <div class="container">
+    <p>
+      Diese Fragen beziehen sich auf alle Themen dieser Website. Bei Bedarf kannst du
+      zu den einzelnen Seiten zurückkehren und nachlesen. Jede falsche Antwort enthält
+      eine Erklärung und einen Link zur richtigen Seite.
+    </p>
+
+    <div class="quiz-wrap">
+      <!-- Progress -->
+      <div id="quiz-progress-text" class="quiz-progress">Frage 1 von 10</div>
+      <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill" class="quiz-progress-fill" style="width:0%"></div>
+      </div>
+
+      <!-- Question area -->
+      <div id="quiz-area">
+        <div id="quiz-question" class="quiz-question"></div>
+        <div id="quiz-options" class="quiz-options"></div>
+        <div id="quiz-explanation" class="quiz-explanation"></div>
+        <button id="quiz-next" class="quiz-next-btn">Nächste Frage →</button>
+      </div>
+
+      <!-- Result screen -->
+      <div id="quiz-result" class="quiz-result">
+        <div class="quiz-score" id="result-score"></div>
+        <div class="quiz-score-label">von 10 Fragen richtig beantwortet</div>
+        <p class="quiz-verdict" id="result-verdict"></p>
+        <div class="quiz-action-btns">
+          <button class="btn-primary" onclick="startQuiz()">Nochmals versuchen</button>
+          <a href="index.html" class="btn-secondary">Zur Startseite</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Schulprojekt Geschichte &mdash; Der Grabenkrieg 1914–1918 &mdash; Alle verwendeten Quellen sind auf den jeweiligen Seiten angegeben.</p>
+  </footer>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
