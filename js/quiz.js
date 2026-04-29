@@ -80,30 +80,6 @@ const QUESTIONS = [
     link: 'alltag.html'
   },
   {
-    q: 'Was versteht man unter «Trench Foot» (Grabenfuss)?',
-    options: [
-      'Eine Technik, um leise im Schlamm zu marschieren',
-      'Eine schwere Gewebserkrankung durch langes Stehen in kaltem, verschmutztem Wasser im Graben',
-      'Einen militärischen Ausdruck für eine Patrouille ins Niemandsland',
-      'Eine Verletzung durch Stacheldraht im Niemandsland'
-    ],
-    correct: 1,
-    explanation: 'Trench Foot entstand durch tagelangen Aufenthalt in kaltem, feuchtem Schlamm. Es schädigte das Gewebe der Füsse schwer, oft bis zur Amputation. Zehntausende von Soldaten litten im ersten Kriegswinter daran.',
-    link: 'alltag.html'
-  },
-  {
-    q: 'Warum wurde die Chanson de Craonne von der französischen Regierung verboten?',
-    options: [
-      'Weil sie obszöne Sprache enthielt',
-      'Weil sie von einem deutschen Komponisten stammte',
-      'Weil sie die Hoffnungslosigkeit des Krieges und den Klassengegensatz thematisierte und die Moral untergrab',
-      'Weil sie militärische Geheimnisse enthüllte'
-    ],
-    correct: 2,
-    explanation: 'Die Chanson de Craonne sprach offen aus, was viele Soldaten dachten: dass sie «Geopferte» seien, während die Bourgeoisie sicher zuhause sass. Das war politisch gefährlich — das Lied blieb bis 1974 in Frankreich verboten.',
-    link: 'alltag.html'
-  },
-  {
     q: 'Wie funktionierte das Etappensystem an der Westfront?',
     options: [
       'Soldaten blieben bis zum Ende des Krieges an derselben Frontstellung',
@@ -216,13 +192,13 @@ function showResult() {
   document.getElementById('result-score').textContent = score;
 
   let verdict;
-  if (score === 10) {
+  if (score === 8) {
     verdict = 'Ausgezeichnet! Du hast alle Fragen richtig beantwortet. Perfektes Wissen über den Grabenkrieg!';
-  } else if (score >= 8) {
-    verdict = 'Sehr gut! Du hast ein solides Verständnis des Themas.';
   } else if (score >= 6) {
+    verdict = 'Sehr gut! Du hast ein solides Verständnis des Themas.';
+  } else if (score >= 5) {
     verdict = 'Gut! Einige Details sind dir noch nicht ganz vertraut — ein Blick in die Unterseiten lohnt sich.';
-  } else if (score >= 4) {
+  } else if (score >= 3) {
     verdict = 'Nicht schlecht, aber es gibt noch Lücken. Lies die Seiten zu Grabensystem, Taktik und Alltag nochmals durch.';
   } else {
     verdict = 'Beginne am besten noch einmal von vorne — die Seiten zu Grabensystem, Taktik und Alltag enthalten alle Antworten.';

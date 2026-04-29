@@ -64,6 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!track) return;
 
   let activeIndex = null;
+  let items = [];
 
   TIMELINE_EVENTS.forEach((event, i) => {
     const item = document.createElement('div');
@@ -77,15 +78,22 @@ document.addEventListener('DOMContentLoaded', () => {
       if (activeIndex === i) {
         // Toggle off
         detail.classList.remove('open');
+        item.classList.remove('highlight');
         activeIndex = null;
       } else {
+        // Remove highlight from previously active item
+        if (activeIndex !== null) {
+          items[activeIndex].classList.remove('highlight');
+        }
         detail.innerHTML = `<h4>${event.title}</h4><p>${event.description}</p>`;
         detail.classList.add('open');
+        item.classList.add('highlight');
         activeIndex = i;
         // Scroll detail into view on mobile
         detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
     });
+    items.push(item);
     track.appendChild(item);
   });
 });
